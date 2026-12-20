@@ -1,7 +1,7 @@
 namespace terminal_recorder;
 
 import std;
-import .internal.core;
+import .internal.terminal_recorder_core;
 
 struct ReplaySession {
     last_ts_ms:  i64 = 0,
@@ -30,7 +30,7 @@ fn replay_session(rec: ReplaySession&, frame_ts_ms: i64, payload_len: i64, speed
     if frame_ts_ms < rec.last_ts_ms {
         return ReplayResult { ok: false, rc: 2, .. };
     }
-    let wait = core::scaled_delay(frame_ts_ms - rec.last_ts_ms, speed_pct);
+    let wait = terminal_recorder_core::scaled_delay(frame_ts_ms - rec.last_ts_ms, speed_pct);
     rec.last_ts_ms = frame_ts_ms;
     rec.frames += 1;
     rec.total_bytes += payload_len;
