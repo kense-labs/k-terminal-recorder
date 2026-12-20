@@ -1,6 +1,6 @@
 # k-terminal-recorder
 
-K1260 · 会话回放 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1260 · 会话回放 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 终端录制帧时间轴回放调度器，按单调递增时间戳与倍速因子推进帧索引并拒绝时间倒流帧。
 
@@ -11,7 +11,7 @@ K1260 · 会话回放 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import terminal_recorder;`：
 
 ```sh
-k add kense-labs/k-terminal-recorder --version "^0.1.0"
+k add kense-labs/k-terminal-recorder --version "^0.1.1"
 k lock
 k audit
 ```
